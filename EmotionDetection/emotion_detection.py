@@ -15,7 +15,7 @@ def emotion_detector(text_to_analyze):
         for emo, score in emotion_list.items():
             if score > max_score:
                 max_score, max_emo = score, emo
-        emotion_list["dominant_emoton"] = max_emo
+        emotion_list["dominant_emotion"] = max_emo
         return emotion_list
     else:
         return {}
